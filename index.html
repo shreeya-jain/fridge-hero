@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fridge Hero</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Fridge Hero 🍳</h1>
+      <p class="subtitle">Turn your ingredients into magic</p>
+    </header>
+
+    <main>
+      <section class="form-section" aria-labelledby="ingredients-heading">
+        <h2 id="ingredients-heading" class="visually-hidden">Your ingredients</h2>
+        <form id="recipe-form" class="recipe-form" autocomplete="off">
+          <div class="field">
+            <label for="ingredient-1">Ingredient 1</label>
+            <input type="text" id="ingredient-1" name="ingredient-1" placeholder="e.g. eggs">
+          </div>
+          <div class="field">
+            <label for="ingredient-2">Ingredient 2</label>
+            <input type="text" id="ingredient-2" name="ingredient-2" placeholder="e.g. spinach">
+          </div>
+          <div class="field">
+            <label for="ingredient-3">Ingredient 3</label>
+            <input type="text" id="ingredient-3" name="ingredient-3" placeholder="e.g. cheddar">
+          </div>
+          <button type="submit" class="btn-cook">Cook Magic ✨</button>
+        </form>
+      </section>
+
+      <article id="result-card" class="result-card" hidden aria-live="polite">
+        <header class="result-card__header">
+          <h2>Your recipe magic</h2>
+        </header>
+        <div id="result-loading" class="result-loading" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Cooking up ideas…</span>
+        </div>
+        <div id="result-content" class="result-card__body"></div>
+      </article>
+    </main>
+
+    <footer>
+      <details class="settings">
+        <summary>API settings</summary>
+        <div class="settings-body">
+          <label for="api-key">Gemini API key</label>
+          <input
+            type="password"
+            id="api-key"
+            placeholder="Paste your key from Google AI Studio"
+            autocomplete="off"
+          >
+          <p class="settings-hint">
+            Get a free key at
+            <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a>.
+          </p>
+        </div>
+      </details>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
